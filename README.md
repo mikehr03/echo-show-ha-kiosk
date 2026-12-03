@@ -1,10 +1,10 @@
 # echo-show-ha-kiosk
 
-Turn old **Amazon Echo Show** devices into local **Home Assistant** wall panels and voice
+Turn old **Amazon Echo Show** and **Echo Dot** devices into local **Home Assistant** wall panels and voice
 satellites – no Amazon cloud, no Alexa.
 
-This is a practical, step-by-step guide based on converting my own Echo Show 5 (1st gen)
-and Echo Show 8 (1st gen) with the
+This is a practical, step-by-step guide based on converting my own Echo Show 5 (1st gen),
+Echo Show 8 (1st gen) and Echo Dot (2nd gen) with the
 [LineageOS Kiosk Satellite image](https://github.com/jxlarrea/lineageos-echo-kiosk-satellite).
 It collects every command I needed (Windows **and** macOS), the pitfalls I hit, and how I
 set up the devices afterwards.
@@ -30,6 +30,7 @@ set up the devices afterwards.
 |---|---|---|
 | Echo Show 5 (1st gen, 2019) | `checkers` | ✅ tested |
 | Echo Show 8 (1st gen, 2019) | `crown` | ✅ tested |
+| Echo Dot (2nd gen, 2016) | `biscuit` | ✅ tested – headless voice satellite, see [chapter 8](docs/08-echo-dot-2nd-gen.md) |
 | Echo Show 5 (2nd gen, 2021) | `cronos` | covered by the upstream docs |
 
 Other models are **not** supported by the image. Never flash a package meant for another
@@ -56,11 +57,12 @@ codename.
 5. [Set up Kiosk Satellite & Home Assistant](docs/05-kiosk-satellite-setup.md)
 6. [Network tips (UniFi / VLANs / firewall)](docs/06-network.md)
 7. [Dashboard design for small screens](docs/07-dashboard-design.md)
-8. [Troubleshooting](docs/troubleshooting.md)
+8. [Echo Dot (2nd gen) as headless voice satellite](docs/08-echo-dot-2nd-gen.md)
+9. [Troubleshooting](docs/troubleshooting.md)
 
 ## Requirements
 
-- An Echo Show that is **already unlocked** (amonet + TWRP). If yours is still stock, follow
+- An Echo that is **already unlocked** (amonet + TWRP). If yours is still stock, follow
   the unlock guide in the upstream repo first.
 - A PC (Windows) or Mac with a **USB data cable** (many Micro-USB cables are charge-only)
 - Home Assistant reachable from the Echo's network
