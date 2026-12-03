@@ -33,3 +33,5 @@ So the HA dashboard only shows what Kiosk Satellite can't.
 - Use a median/group sensor for room temperature instead of listing every sensor.
 - Remove leftover entities from old kiosk apps (e.g. Fully Kiosk media players) after
   migrating.
+
+Echo Dot (2nd gen)? → [chapter 8](08-echo-dot-2nd-gen.md)
